@@ -79,6 +79,12 @@ with an extra permission for liveries and textures. In short:
 Full text: [LICENSE.txt](LICENSE.txt). For permissions, open an issue or
 email elzatvortex@gmail.com.
 
+## Support
+
+The F-22 is free and stays free. If you'd like to support Elzat Vortex's
+development, you can donate via PayPal: https://paypal.me/elzat231
+(optional, never required).
+
 ## Credits
 
 - **Elzat Vortex**: exterior model, flight model and flight control plugin,
