@@ -1,0 +1,110 @@
+F-22 by BA Studio & Elzat Vortex
+Version 1.0 for X-Plane 12
+License
+
+Copyright (c) 2026 Elzat Vortex and BA Studio. Some rights reserved.
+
+
+1. LICENSE
+
+This aircraft package is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License
+(CC BY-NC-ND 4.0), with the additional permission in section 2.
+
+Summary: https://creativecommons.org/licenses/by-nc-nd/4.0/
+Full legal text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+This covers everything in the package: the 3-D models, textures,
+cockpit, animations, flight model (.acf), sounds, particle effects,
+documentation and the compiled plugins.
+
+In short, you may:
+  - download and fly it for free;
+  - share the unmodified package anywhere, as long as you give credit
+    (see section 4) and do not charge for it.
+
+You may not:
+  - sell it, or include it in any paid product, bundle or service;
+  - share a modified version of the package or of any file in it,
+    except as allowed in section 2.
+
+You may change files for your own private use. If you want to share a
+modified version, contact us first and get written permission
+(section 5).
+
+
+2. ADDITIONAL PERMISSION: LIVERIES AND TEXTURES
+
+In addition to CC BY-NC-ND 4.0, you may create and share, without
+asking us:
+  - liveries and repaints;
+  - modified, new or upgraded texture and material image files
+    (for example color, normal, roughness/metal and lit maps).
+
+When you share them:
+  - share only your own texture/material image files and your livery
+    folder, not our models (.obj), flight model (.acf), plugins or
+    other files;
+  - give credit to the aircraft as described in section 4;
+  - do not charge for them.
+
+Changes to any other file (models, .acf, plugins, sounds, effects and
+so on) are not covered by this permission.
+
+
+3. COMPILED PLUGINS
+
+The plugins in the "plugins" folder are provided in compiled form
+under the same terms. You may share them only unmodified and only as
+part of this package. Do not modify, decompile or reverse engineer
+them for redistribution. Their source code is not part of this
+release.
+
+
+4. HOW TO GIVE CREDIT
+
+Name the aircraft and its authors, and link to the official page:
+
+  "F-22 by BA Studio & Elzat Vortex"
+  https://github.com/Elzat-Vortex/F-22
+  (also available on X-Plane.org)
+
+Do not suggest that we endorse you or your use.
+
+
+5. CONTACT AND PERMISSIONS
+
+For permission to share modified files, open an issue on GitHub
+or email us:
+  GitHub: https://github.com/Elzat-Vortex/F-22/issues
+  Email:  elzatvortex@gmail.com
+
+Updates and issue reports: https://github.com/Elzat-Vortex/F-22
+
+
+6. THIRD-PARTY NOTICES
+
+  - Fonts: B612 and B612 Mono, Copyright 2012 The B612 Project Authors
+    (https://github.com/polarsys/b612), licensed under the SIL Open
+    Font License 1.1. B612 Mono draws the HUD; B612 and B612 Mono are
+    embedded (subset) in the player manual PDF. The licence text is in
+    plugins/BA_F22_Avionics/64/B612_OFL.txt.
+  - All images in the player manual and the aircraft preview images
+    are our own X-Plane 12 screenshots and model renders.
+  - X-Plane is a trademark of Laminar Research. The plugins are built
+    with the X-Plane SDK. The flight model also uses airfoils that ship
+    with X-Plane; the included airfoil "BA_F22 Maneuver Wing.afl" is
+    adapted from one of them.
+
+
+7. DISCLAIMERS
+
+This is a fan-made simulation for entertainment use only. It is not
+affiliated with, endorsed by or sponsored by Lockheed Martin, Boeing,
+Pratt & Whitney, the United States Air Force or the U.S. Department
+of Defense. All names and trademarks belong to their owners. Not for
+real-world training or navigation.
+
+The package is provided "as is", without warranty of any kind.
+To the extent allowed by law, the authors are not liable for any
+damage or loss that results from its use.

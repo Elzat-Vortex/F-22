@@ -1,0 +1,28 @@
+name: Permission request
+description: Ask to share a modified version (not needed for liveries or textures).
+labels: ["permission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Liveries, repaints and texture / material upgrades do not need permission.
+        Use this form for anything else, such as changes to the model, flight model, sounds or effects.
+  - type: textarea
+    id: change
+    attributes:
+      label: What did you change?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where do you want to share it?
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: It will be free and will credit "F-22 by BA Studio & Elzat Vortex".
+          required: true

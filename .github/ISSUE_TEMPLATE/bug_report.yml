@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in the F-22 does not work or looks wrong.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: F-22 version
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: xplane
+    attributes:
+      label: X-Plane version
+      placeholder: "12.4.3"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      placeholder: |
+        1. Start on runway ... with engines running
+        2. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Log.txt
+      description: Attach Log.txt from your X-Plane 12 folder (drag the file here).
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
