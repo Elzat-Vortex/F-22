@@ -11,11 +11,15 @@ A free F-22 for X-Plane 12. Version 1.0.
 
 ## Download
 
-- **X-Plane.org:** [F-22 by BA Studio & Elzat Vortex](XPLANE_ORG_LINK)
+- **X-Plane.org:** [F-22 by BA Studio & Elzat Vortex](https://forums.x-plane.org/files/file/102980-f-22-by-ba-studio-elzat-vortex/)
 - **GitHub:** [Releases](https://github.com/Elzat-Vortex/F-22/releases)
 
 Both have the same file: `F-22_BA-Studio_Elzat-Vortex_v1.0.zip` (48.5 MB).
 SHA-256: `5114f0c8115edc45f3eec3d572d7a0c016aa18baee521cf9c9f6e0a3f5e2d23b`
+
+## Community
+
+Come talk with us on [Discord](https://discord.gg/XTSqnsdQWA). It's our main place for questions, screenshots and news.
 
 ## Requirements
 
